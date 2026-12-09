@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you refer to Diwan, please cite it as below."
+type: software
+title: "Diwan: making the Arab world agent-ready"
+abstract: "Diwan is an open-source community project that keeps the open record of Arabic and MENA AI and runs the Agent-Ready Index, a monthly public score of how ready MENA companies and governments are for AI agents."
+authors:
+  - name: "Diwan contributors"
+repository-code: "https://github.com/diwan-ai/.github"
+url: "https://diwan-ai.github.io"
+license: MIT
+keywords:
+  - Arabic
+  - MENA
+  - AI
+  - LLM
+  - MCP
+  - agents
+  - AI agents
+  - NLP
+  - open source
+  - Saudi Arabia
+  - UAE
+  - Egypt
+date-released: "2026-12-10"

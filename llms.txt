@@ -1,0 +1,22 @@
+# Diwan
+
+> Diwan (ديوان) is an open-source community project: the open record of Arabic and MENA AI (models, datasets, benchmarks, packages, agent skills, plugins and MCP servers), plus the Agent-Ready Index, a monthly public score of how ready MENA companies and governments are for AI agents. Data is CC0, code is MIT. Every public text is in Arabic and English. An entry is called official only with proof from its owner's own domain or org.
+
+## Organisation
+
+- [Org profile](https://github.com/diwan-ai/.github/blob/main/profile/README.md): What Diwan is, what it believes and what it builds (Arabic and English).
+- [Manifesto (English)](https://github.com/diwan-ai/.github/blob/main/profile/MANIFESTO.en.md): Why Diwan exists.
+- [Manifesto (Arabic)](https://github.com/diwan-ai/.github/blob/main/profile/MANIFESTO.ar.md): The same in Arabic.
+- [Governance (English)](https://github.com/diwan-ai/.github/blob/main/GOVERNANCE.en.md): Roles, how decisions are made, and how to become a maintainer.
+- [Governance (Arabic)](https://github.com/diwan-ai/.github/blob/main/GOVERNANCE.md): The same in Arabic.
+
+## Projects
+
+- [Diwan directory](https://github.com/diwan-ai/diwan/blob/main/README.en.md): The bilingual record of Arabic and MENA AI resources, with index.json, llms.txt and a read-only MCP server.
+- [Diwan directory llms.txt](https://github.com/diwan-ai/diwan/blob/main/llms.txt): Every entry in the directory, for AI agents.
+- [Agent-Ready Index](https://github.com/diwan-ai/agent-ready-index/blob/main/README.en.md): The monthly score of how ready MENA organisations are for AI agents.
+
+## Optional
+
+- [Guide for AI agents](https://github.com/diwan-ai/.github/blob/main/AGENTS.md): Folder layout and rules for AI coding agents.
+- [Licence](https://github.com/diwan-ai/.github/blob/main/LICENSE): MIT.
