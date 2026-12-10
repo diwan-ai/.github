@@ -38,7 +38,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by a private message to the maintainers listed in [GOVERNANCE.en.md](https://github.com/diwan-ai/.github/blob/main/GOVERNANCE.en.md). To start a private talk, open an issue in [diwan-ai/.github](https://github.com/diwan-ai/.github/issues) with the title "Conduct: private contact" and no details; a maintainer will contact you. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by email at [devmsh87@gmail.com](mailto:devmsh87@gmail.com), or by a private message to the maintainers listed in [GOVERNANCE.en.md](https://github.com/diwan-ai/.github/blob/main/GOVERNANCE.en.md). All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 
