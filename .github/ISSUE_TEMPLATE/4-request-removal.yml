@@ -1,0 +1,39 @@
+name: "اطلب إزالة شعار أو بيانات · Request removal"
+description: "لأصحاب المشاريع والشركات: إزالة شعار أو مُدخَل أو بيانات عنكم · For project and company owners: remove a logo, an entry or data about you"
+title: "[إزالة · Removal]: "
+labels: ["removal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        نحترم طلبات الإزالة ونرد خلال 7 أيام. لا تكتب هنا أي بيانات شخصية خاصة.
+        We respect removal requests and reply within 7 days. Do not write private personal data here.
+  - type: input
+    id: link
+    attributes:
+      label: "الرابط في ديوان · Link on Diwan"
+      placeholder: "https://diwan-ai.github.io/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: "ما الذي تريد إزالته؟ · What should we remove?"
+      options:
+        - "الشعار · the logo"
+        - "المُدخَل كاملًا · the whole entry"
+        - "معلومة محددة · one piece of data"
+        - "صفحة الشركة · the company page"
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: "صلتك بالمشروع أو الشركة · How you relate to the project or company"
+      description: "مثلًا: مشرف المستودع، أو موظف، مع رابط يثبت ذلك إن أمكن · For example: repo maintainer or employee, with a link that proves it if you can"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "تفاصيل · Details"

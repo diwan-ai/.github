@@ -1,0 +1,24 @@
+name: "بلّغ عن خطأ في مُدخَل أو تحديث · Report a problem with an entry or update"
+description: "معلومة خاطئة أو قديمة، أو رابط لا يعمل، أو تحديث لا يخص المنطقة · Wrong or old facts, a broken link, or an update that is off-topic"
+title: "[خطأ · Problem]: "
+labels: ["entry-problem"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: "رابط المُدخَل أو التحديث · Link to the entry or update"
+      description: "صفحة المُدخَل على الموقع أو ملف YAML · The entry page on the website or its YAML file"
+      placeholder: "https://diwan-ai.github.io/entry/..."
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: "ما الخطأ؟ · What is wrong?"
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: "ما الصحيح؟ ومصدره · What is right, and the source"
+      description: "رابط يثبت المعلومة الصحيحة إن وُجد · A link that proves it, if you have one"

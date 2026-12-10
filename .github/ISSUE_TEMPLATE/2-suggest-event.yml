@@ -1,0 +1,50 @@
+name: "اقترح فعالية أو مجتمعًا · Suggest an event or community"
+description: "فعالية أو مجتمع أو مصدر أخبار عن الذكاء الاصطناعي الوكيل في المنطقة · An event, community or news source about agentic AI in the region"
+title: "[فعالية أو مجتمع · Event or community]: "
+labels: ["event"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        قسم التحديثات يُجمع آليًا من مصادر موثوقة فقط. اقتراحك يساعدنا على إضافة مصادر جديدة.
+        The updates section is collected automatically from trusted sources only. Your suggestion helps us add new sources.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "النوع · Kind"
+      options:
+        - "فعالية · event"
+        - "مجتمع · community"
+        - "مصدر أخبار أو مدونة · news source or blog"
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: "الاسم · Name"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: "الرابط · Link"
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: input
+    id: when-where
+    attributes:
+      label: "الموعد والمكان (للفعاليات) · Date and place (for events)"
+      placeholder: "2027-02-10, الرياض · Riyadh / عن بُعد · online"
+  - type: textarea
+    id: why
+    attributes:
+      label: "لماذا يناسب ديوان؟ · Why does it fit Diwan?"
+      description: "ما صلته بالذكاء الاصطناعي الوكيل أو العربية أو المنطقة؟ · How does it relate to agentic AI, Arabic or the region?"
+    validations:
+      required: true
+  - type: input
+    id: feed
+    attributes:
+      label: "رابط RSS أو تقويم (اختياري) · RSS or calendar link (optional)"
+      placeholder: "https://"

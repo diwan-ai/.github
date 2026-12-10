@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "الموقع · Website"
+    url: https://diwan-ai.github.io
+    about: "تصفّح الدليل ومؤشر الجاهزية للوكلاء · Browse the directory and the Agent-Ready Index"
+  - name: "النقاشات · Discussions"
+    url: https://github.com/diwan-ai/diwan/discussions
+    about: "أسئلة وأفكار · Questions and ideas"
+  - name: "بلاغ أمني خاص · Private security report"
+    url: https://github.com/diwan-ai/.github/blob/main/SECURITY.en.md
+    about: "لا تنشر المشكلات الأمنية علنًا · Do not post security problems in public"

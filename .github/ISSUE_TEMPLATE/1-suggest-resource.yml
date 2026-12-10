@@ -1,0 +1,62 @@
+name: "اقترح موردًا · Suggest a resource"
+description: "أضف نموذجًا أو مجموعة بيانات أو حزمة أو مهارة أو خادم MCP إلى ديوان · Add a model, dataset, package, skill or MCP server to Diwan"
+title: "[مورد · Resource]: "
+labels: ["new-entry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكرًا لك. يمكنك الكتابة بالعربية أو الإنجليزية.
+        Thank you. You can write in Arabic or English.
+  - type: input
+    id: name
+    attributes:
+      label: "الاسم · Name"
+      placeholder: "ALLaM-7B-Instruct"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: "الرابط · Link"
+      description: "الصفحة الرئيسية للمورد (GitHub أو Hugging Face أو npm أو الموقع) · The main page (GitHub, Hugging Face, npm or website)"
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: "النوع · Type"
+      options:
+        - "نموذج · model"
+        - "مجموعة بيانات · dataset"
+        - "معيار تقييم أو لوحة صدارة · benchmark or leaderboard"
+        - "حزمة أو مكتبة · package or library"
+        - "مهارة وكيل · agent skill"
+        - "إضافة · plugin"
+        - "خادم MCP · MCP server"
+        - "واجهة برمجة تطبيقات (API) · API"
+        - "قائمة · list"
+        - "غير ذلك · other"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "لماذا يستحق الإدراج؟ · Why should Diwan list it?"
+      description: "جملة أو جملتان: ماذا يفعل، ولمن ينفع · One or two sentences: what it does and who it helps"
+    validations:
+      required: true
+  - type: input
+    id: proof
+    attributes:
+      label: "إثبات أنه رسمي (اختياري) · Proof it is official (optional)"
+      description: "رابط من نطاق المالك أو حسابه يثبت أنه نشره بنفسه. بدونه يُدرج المورد كمجتمعي · A link on the owner's own domain or org that shows they published it. Without it, the entry is listed as community"
+      placeholder: "https://"
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: "تأكيد · Confirm"
+      options:
+        - label: "المورد متاح للعامة ويخدم العربية أو منطقة الشرق الأوسط وشمال أفريقيا · The resource is public and serves Arabic or the MENA region"
+          required: true
